@@ -64,5 +64,24 @@ Helps prevent counterfeit luxury goods.
 
 Teaches real-world supply chain use cases.
 
-# RESULT : 
+# OUTPUT :
 
+<img width="1917" height="1144" alt="image" src="https://github.com/user-attachments/assets/6f45d857-70a9-4058-aee2-b2e82349a8e2" />
+
+<img width="1914" height="1140" alt="image" src="https://github.com/user-attachments/assets/a415bdcc-8823-463d-8d10-53fb847534d5" />
+
+<img width="1915" height="1144" alt="image" src="https://github.com/user-attachments/assets/dd526426-b936-4cd4-8ddd-d621d00d34ff" />
+
+<img width="1915" height="1138" alt="image" src="https://github.com/user-attachments/assets/c783eb07-b2bb-456e-ba6b-60e5a5f01934" />
+
+<img width="1915" height="1138" alt="image" src="https://github.com/user-attachments/assets/0b3b5c58-ad1a-437d-85bb-a831888a77b3" />
+
+<img width="1918" height="1135" alt="image" src="https://github.com/user-attachments/assets/087b76d8-24af-4186-9a8e-bdcb46e0091f" />
+
+
+
+
+
+
+# RESULT : 
+Thus a smart contract that tracks the supply chain of luxury goods, ensuring authenticity is executed successfully.
